@@ -1,0 +1,13 @@
+# Sekrety i lokalne tokeny — NIGDY nie wysyłaj na GitHuba!
+.env
+.env.local
+.env.*.local
+data/.session_secret
+data/.local_admin_token
+
+# Pamięć i zależności
+node_modules/
+.netlify/
+__pycache__/
+*.pyc
+*.tmp

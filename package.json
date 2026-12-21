@@ -1,0 +1,12 @@
+{
+  "name": "army-command-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dowództwo Operacyjne — System Rakietowy, DEFCON, Obrona PLOT i Personel Discord (Netlify Functions + Blobs)",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}

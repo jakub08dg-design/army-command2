@@ -1,0 +1,28 @@
+[build]
+  publish = "static"
+  functions = "netlify/functions"
+  command = "npm install --no-audit --no-fund"
+
+[functions]
+  node_bundler = "esbuild"
+  included_files = ["config/*.json"]
+
+# Przekierowanie wszystkich żądań /api/* do Netlify Function
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+  force = true
+
+# SPA fallback dla stron frontendu
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"

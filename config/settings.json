@@ -1,0 +1,102 @@
+{
+  "server_name": "DOWÓDZTWO OPERACYJNE",
+  "server_subtitle": "GLOBALNA SIEĆ WYKRYWANIA I KONTROLI POCISKÓW",
+  "owner_discord_id": "686561233876680799",
+  "default_flight_hours": 24,
+  "defcon_thresholds_km": {
+    "defcon_1": 800,
+    "defcon_2": 2500,
+    "defcon_3": 6000
+  },
+  "map_default_center": [48.5, 14.0],
+  "map_default_zoom": 3,
+  "missile_types": [
+    {
+      "id": "LGM-30G",
+      "name": "LGM-30G Minuteman III (ICBM)",
+      "max_altitude_km": 1200,
+      "cruise_mach": 23.0,
+      "warhead": "Termojądrowa W87 (symulacja)",
+      "color": "#ff4d4f",
+      "blast_radius_km": { "core": 14, "severe": 48, "outer": 120 }
+    },
+    {
+      "id": "UGM-133",
+      "name": "UGM-133 Trident II (SLBM)",
+      "max_altitude_km": 1100,
+      "cruise_mach": 24.0,
+      "warhead": "Głowica MIRV Mk5 (symulacja)",
+      "color": "#ff7a45",
+      "blast_radius_km": { "core": 18, "severe": 60, "outer": 150 }
+    },
+    {
+      "id": "AGM-183",
+      "name": "AGM-183 ARRW (Hipersoniczny)",
+      "max_altitude_km": 420,
+      "cruise_mach": 17.5,
+      "warhead": "Kinetyczna / HGV (symulacja)",
+      "color": "#faad14",
+      "blast_radius_km": { "core": 6, "severe": 22, "outer": 55 }
+    },
+    {
+      "id": "BGM-109",
+      "name": "BGM-109 Tomahawk (Manewrujący)",
+      "max_altitude_km": 45,
+      "cruise_mach": 0.78,
+      "warhead": "Konwencjonalna HE (symulacja)",
+      "color": "#38bdf8",
+      "blast_radius_km": { "core": 2.5, "severe": 9, "outer": 24 }
+    },
+    {
+      "id": "ATACMS",
+      "name": "MGM-140 ATACMS (Taktyczny)",
+      "max_altitude_km": 50,
+      "cruise_mach": 3.5,
+      "warhead": "Taktyczna HE (symulacja)",
+      "color": "#a78bfa",
+      "blast_radius_km": { "core": 3.5, "severe": 12, "outer": 32 }
+    }
+  ],
+  "defense_types": [
+    {
+      "id": "PATRIOT",
+      "name": "MIM-104 Patriot PAC-3",
+      "range_km": 450,
+      "success_rate": 72,
+      "interceptors_max": 6,
+      "color": "#10b981"
+    },
+    {
+      "id": "THAAD",
+      "name": "THAAD (Terminal High Altitude)",
+      "range_km": 800,
+      "success_rate": 84,
+      "interceptors_max": 4,
+      "color": "#22d3ee"
+    },
+    {
+      "id": "AEGIS",
+      "name": "Aegis BMD (Morski / SM-3)",
+      "range_km": 1250,
+      "success_rate": 78,
+      "interceptors_max": 6,
+      "color": "#38bdf8"
+    },
+    {
+      "id": "S-400",
+      "name": "S-400 Triumf (OPFOR)",
+      "range_km": 600,
+      "success_rate": 68,
+      "interceptors_max": 6,
+      "color": "#fb7185"
+    },
+    {
+      "id": "IRON_DOME",
+      "name": "SHORAD / Krótki zasięg",
+      "range_km": 180,
+      "success_rate": 88,
+      "interceptors_max": 10,
+      "color": "#a78bfa"
+    }
+  ]
+}

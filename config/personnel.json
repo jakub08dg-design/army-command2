@@ -1,0 +1,79 @@
+[
+  {
+    "discord_id": "686561233876680799",
+    "display_name": "Dowódca Główny",
+    "callsign": "OVERLORD-1",
+    "rank_code": "GEN",
+    "unit": "NORAD / Dowództwo Strategiczne",
+    "faction": "COALITION",
+    "status": "ACTIVE",
+    "avatar_url": "",
+    "notes": "Właściciel serwera i administrator systemu rakietowego."
+  },
+  {
+    "discord_id": "100000000000000001",
+    "display_name": "Szef Sztabu (przykład)",
+    "callsign": "SENTINEL-2",
+    "rank_code": "LTG",
+    "unit": "Sztab Generalny — Sektor Europa",
+    "faction": "COALITION",
+    "status": "ACTIVE",
+    "avatar_url": "",
+    "notes": "Przykładowy wpis — podmień Discord ID w pliku config/personnel.json lub panelu admina."
+  },
+  {
+    "discord_id": "100000000000000002",
+    "display_name": "Oficer Operacyjny (przykład)",
+    "callsign": "FALCON-6",
+    "rank_code": "COL",
+    "unit": "1. Dywizja Pancerna",
+    "faction": "COALITION",
+    "status": "ACTIVE",
+    "avatar_url": "",
+    "notes": "Koordynacja uderzeń i podziału terytoriów."
+  },
+  {
+    "discord_id": "100000000000000003",
+    "display_name": "Dowódca Baterii (przykład)",
+    "callsign": "THUNDER-4",
+    "rank_code": "MAJ",
+    "unit": "Bateria Rakietowa Alpha",
+    "faction": "COALITION",
+    "status": "DEPLOYED",
+    "avatar_url": "",
+    "notes": "Nadzoruje silosy startowe Sektora Północ."
+  },
+  {
+    "discord_id": "100000000000000004",
+    "display_name": "Oficer Wywiadu (przykład)",
+    "callsign": "SPECTRE-9",
+    "rank_code": "CPT",
+    "unit": "Sekcja Zwiadu Satelitarnego",
+    "faction": "NEUTRAL",
+    "status": "ACTIVE",
+    "avatar_url": "",
+    "notes": "Monitorowanie telemetrii i sygnatur termicznych."
+  },
+  {
+    "discord_id": "100000000000000005",
+    "display_name": "Starszy Sierżant (przykład)",
+    "callsign": "ANVIL-3",
+    "rank_code": "MSG",
+    "unit": "2. Korpus Zmechanizowany",
+    "faction": "OPFOR",
+    "status": "ACTIVE",
+    "avatar_url": "",
+    "notes": "Przykładowy dowódca przeciwnej frakcji."
+  },
+  {
+    "discord_id": "100000000000000006",
+    "display_name": "Operator Radaru (przykład)",
+    "callsign": "ECHO-7",
+    "rank_code": "SGT",
+    "unit": "Wczesne Ostrzeganie NORAD",
+    "faction": "COALITION",
+    "status": "ACTIVE",
+    "avatar_url": "",
+    "notes": "Analiza trajektorii i alerty DEFCON."
+  }
+]

@@ -1,0 +1,159 @@
+[
+  {
+    "id": "MSL-261221-CCFA",
+    "designation": "ICBM-04",
+    "missile_type_id": "AGM-183",
+    "status": "IN_FLIGHT",
+    "origin": {
+      "lat": 38.13456,
+      "lng": -40.07813,
+      "label": "Baza (38.1°, -40.1°)"
+    },
+    "target": {
+      "lat": 71.52491,
+      "lng": 39.375,
+      "label": "Sektor (71.5°, 39.4°)"
+    },
+    "distance_km": 5654.6,
+    "launched_at": "2026-12-21T18:34:21.340268Z",
+    "duration_seconds": 21636,
+    "impact_at": "2026-12-22T00:34:57.340268Z",
+    "impacted_at": null,
+    "launched_by_discord_id": "686561233876680799",
+    "operator_discord_id": "686561233876680799",
+    "faction": "COALITION",
+    "notes": "",
+    "history": [
+      {
+        "id": "d3e56fbb",
+        "timestamp": "2026-12-21T18:34:21.340268Z",
+        "event": "LAUNCH",
+        "actor_discord_id": "686561233876680799",
+        "message": "Wystrzelono ICBM-04 (AGM-183) z Baza (38.1°, -40.1°) do Sektor (71.5°, 39.4°). Dystans: 5655 km. Czas lotu: 6h 00m 36s."
+      }
+    ]
+  },
+  {
+    "id": "MSL-DEMO-01",
+    "designation": "ICBM-01 „ATLAS”",
+    "missile_type_id": "LGM-30G",
+    "status": "IN_FLIGHT",
+    "origin": {
+      "lat": 34.742,
+      "lng": -120.5724,
+      "label": "Baza Vandenberg, USA"
+    },
+    "target": {
+      "lat": 52.2297,
+      "lng": 21.0122,
+      "label": "Sektor Warszawa, PL"
+    },
+    "distance_km": 9649.8,
+    "launched_at": "2026-12-21T04:00:46.222437Z",
+    "duration_seconds": 86400,
+    "impact_at": "2026-12-22T04:00:46.222437Z",
+    "impacted_at": null,
+    "launched_by_discord_id": "686561233876680799",
+    "operator_discord_id": "100000000000000001",
+    "faction": "COALITION",
+    "notes": "Przykładowy lot demonstracyjny — kliknij linię, aby zobaczyć telemetrię lub usuń w panelu admina.",
+    "history": [
+      {
+        "id": "6098236b",
+        "timestamp": "2026-12-21T04:00:46.222437Z",
+        "event": "LAUNCH",
+        "actor_discord_id": "686561233876680799",
+        "message": "Autoryzowano start pocisku ICBM-01 „ATLAS” (Baza Vandenberg, USA → Sektor Warszawa, PL). Czas lotu: 24h 00m. Dystans: 9650 km."
+      },
+      {
+        "id": "dfea4a98",
+        "timestamp": "2026-12-21T06:00:46.222437Z",
+        "event": "TELEMETRY",
+        "actor_discord_id": "SYSTEM",
+        "message": "Pocisk osiągnął fazę balistyczną środkową (Midcourse). Sygnatura potwierdzona przez radary orbitalne."
+      }
+    ]
+  },
+  {
+    "id": "MSL-DEMO-02",
+    "designation": "HGV-07 „VALKYRIE”",
+    "missile_type_id": "AGM-183",
+    "status": "IN_FLIGHT",
+    "origin": {
+      "lat": 37.0902,
+      "lng": 26.8,
+      "label": "Platforma Morza Egejskiego"
+    },
+    "target": {
+      "lat": 50.0755,
+      "lng": 14.4378,
+      "label": "Sektor Praga, CZ"
+    },
+    "distance_km": 1748.9,
+    "launched_at": "2026-12-20T22:42:46.222437Z",
+    "duration_seconds": 86400,
+    "impact_at": "2026-12-21T22:42:46.222437Z",
+    "impacted_at": null,
+    "launched_by_discord_id": "686561233876680799",
+    "operator_discord_id": "100000000000000005",
+    "faction": "OPFOR",
+    "notes": "Wykryto hipersoniczny pojazd szybujący w strefie zbliżania — wysoki poziom zagrożenia DEFCON.",
+    "history": [
+      {
+        "id": "dae011e5",
+        "timestamp": "2026-12-20T22:42:46.222437Z",
+        "event": "LAUNCH",
+        "actor_discord_id": "686561233876680799",
+        "message": "Wykryto start HGV-07 „VALKYRIE” (Platforma Morza Egejskiego → Sektor Praga, CZ). Czas lotu: 24h 00m."
+      },
+      {
+        "id": "c03e6762",
+        "timestamp": "2026-12-21T10:42:46.222437Z",
+        "event": "ALERT",
+        "actor_discord_id": "SYSTEM",
+        "message": "Obiekt przekroczył próg dystansu — podniesiono gotowość obrony przeciwlotniczej."
+      }
+    ]
+  },
+  {
+    "id": "MSL-DEMO-03",
+    "designation": "SLBM-03 „TRIDENT”",
+    "missile_type_id": "UGM-133",
+    "status": "IMPACT",
+    "origin": {
+      "lat": 56.1304,
+      "lng": -4.2518,
+      "label": "Baza Clyde, UK"
+    },
+    "target": {
+      "lat": 59.3293,
+      "lng": 18.0686,
+      "label": "Sektor Bałtyk / Sztokholm"
+    },
+    "distance_km": 1364.8,
+    "launched_at": "2026-12-20T12:12:46.222437Z",
+    "duration_seconds": 86400,
+    "impact_at": "2026-12-21T12:12:46.222437Z",
+    "impacted_at": "2026-12-21T12:12:46.222437Z",
+    "launched_by_discord_id": "686561233876680799",
+    "operator_discord_id": "100000000000000003",
+    "faction": "COALITION",
+    "notes": "Przykładowy punkt uderzenia pozostawiony na mapie. Administrator może usunąć go razem z pociskiem.",
+    "history": [
+      {
+        "id": "0c2869ff",
+        "timestamp": "2026-12-20T12:12:46.222437Z",
+        "event": "LAUNCH",
+        "actor_discord_id": "686561233876680799",
+        "message": "Start pocisku SLBM-03 „TRIDENT” z Baza Clyde, UK w kierunku Sektor Bałtyk / Sztokholm."
+      },
+      {
+        "id": "abe66e5d",
+        "timestamp": "2026-12-21T12:12:46.222437Z",
+        "event": "IMPACT",
+        "actor_discord_id": "SYSTEM",
+        "message": "POTWIERDZONO UDERZENIE w sektorze Sektor Bałtyk / Sztokholm (59.329, 18.069). Punkt uderzenia oznaczony na mapie."
+      }
+    ]
+  }
+]

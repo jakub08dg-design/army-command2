@@ -1,0 +1,74 @@
+[
+  {
+    "id": "DEF-DEMO-01",
+    "name": "Patriot „TARCZA-1” (Redzikowo)",
+    "type_id": "PATRIOT",
+    "faction": "COALITION",
+    "lat": 54.4789,
+    "lng": 17.1055,
+    "range_km": 600,
+    "success_rate": 72,
+    "interceptors_left": 6,
+    "interceptors_max": 6,
+    "operator_discord_id": "100000000000000006",
+    "active": true,
+    "notes": "Przykładowa bateria obrony przeciwrakietowej Sektora Północ.",
+    "history": [
+      {
+        "id": "323a0266",
+        "timestamp": "2026-12-21T18:17:45.685734Z",
+        "event": "DEPLOY",
+        "actor_discord_id": "686561233876680799",
+        "message": "Rozmieszczono baterię MIM-104 Patriot PAC-3 (zasięg 600 km, gotowość 6/6 pocisków)."
+      }
+    ]
+  },
+  {
+    "id": "DEF-DEMO-02",
+    "name": "THAAD „AEGIS-CENTRAL” (Praga)",
+    "type_id": "THAAD",
+    "faction": "COALITION",
+    "lat": 50.0755,
+    "lng": 14.4378,
+    "range_km": 850,
+    "success_rate": 84,
+    "interceptors_left": 4,
+    "interceptors_max": 4,
+    "operator_discord_id": "100000000000000003",
+    "active": true,
+    "notes": "Osłona antybalistyczna Europy Środkowej — gotowa do przechwycenia celów w strefie podejścia.",
+    "history": [
+      {
+        "id": "0032d24b",
+        "timestamp": "2026-12-21T18:17:45.685734Z",
+        "event": "DEPLOY",
+        "actor_discord_id": "686561233876680799",
+        "message": "Rozmieszczono baterię THAAD (zasięg 850 km, skuteczność 84%, gotowość 4/4)."
+      }
+    ]
+  },
+  {
+    "id": "DEF-DEMO-03",
+    "name": "Aegis BMD „NORTH-SEA”",
+    "type_id": "AEGIS",
+    "faction": "COALITION",
+    "lat": 56.2,
+    "lng": 3.5,
+    "range_km": 1250,
+    "success_rate": 78,
+    "interceptors_left": 6,
+    "interceptors_max": 6,
+    "operator_discord_id": "100000000000000001",
+    "active": true,
+    "notes": "Okręt systemu Aegis BMD patrolujący Morze Północne.",
+    "history": [
+      {
+        "id": "d5abfd17",
+        "timestamp": "2026-12-21T18:17:45.685734Z",
+        "event": "DEPLOY",
+        "actor_discord_id": "686561233876680799",
+        "message": "System Aegis BMD wszedł na pozycję patrolu (zasięg 1250 km)."
+      }
+    ]
+  }
+]
